@@ -43,7 +43,7 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0 # origin/<rama base> para comparar avisos en PRs
-      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2
         with:
           # Fijada: la misma versión con la que se compila la web de producción
           # (scripts/flutter-check.sh). Subirla a la vez en los dos sitios.
